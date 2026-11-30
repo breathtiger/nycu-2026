@@ -1,1 +1,4 @@
 h2 {color:#696969;}
+.animate__animated {
+   animation-duration: 2s!important;
+}
