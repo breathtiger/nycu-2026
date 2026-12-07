@@ -2,3 +2,6 @@ h2 {color:#696969;}
 .animate__animated {
    animation-duration: 2s!important;
 }
+.svg-inline--fa,.fa-youtube,.fa-facebook,.fa-line {
+   font-size: 50px;
+}
